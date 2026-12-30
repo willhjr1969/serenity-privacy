@@ -17,7 +17,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Read the last list
-        run: curl -sfL "https://raw.githubusercontent.com/${{ github.repository }}/wassup-news/stories.json" -o previous.json || echo '{}' > previous.json
+        run: |
+          curl -sfL "https://raw.githubusercontent.com/${{ github.repository }}/wassup-news/stories.json" -o previous.json || echo '{}' > previous.json
       - name: Collect stories
         run: python3 wassup/build_news.py previous.json stories.json
       - name: Publish
@@ -28,4 +29,5 @@ jobs:
           git add . && git commit -qm "Latest stories"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" wassup-news
       - name: Keep the schedule on
-        run: curl -sf -X PUT -H "Authorization: Bearer ${{ github.token }}" "https://api.github.com/repos/${{ github.repository }}/actions/workflows/wassup-news.yml/enable" || true
+        run: |
+          curl -sf -X PUT -H "Authorization: Bearer ${{ github.token }}" "https://api.github.com/repos/${{ github.repository }}/actions/workflows/wassup-news.yml/enable" || true
