@@ -176,6 +176,8 @@ def main(previous, state, output):
         url, title = re.sub(r'[?#].*', '', s['u']).rstrip('/'), re.sub(r'\W+', '', fold(s['t']))
         if s['d'] < cutoff or url in urls or title in titles:
             continue
+        if SKIP.search(s['t']) or NOT_BTS.search(s['t']):
+            continue
         # Sites that post dozens of lists a day keep only what is new or about a star.
         age = now.timestamp() - s['d']
         weight = weights.get(s['s'], 2)
