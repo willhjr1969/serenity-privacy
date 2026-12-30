@@ -19,12 +19,13 @@ jobs:
       - name: Read the last list
         run: |
           curl -sfL "https://raw.githubusercontent.com/${{ github.repository }}/wassup-news/stories.json" -o previous.json || echo '{}' > previous.json
+          curl -sfL "https://raw.githubusercontent.com/${{ github.repository }}/wassup-news/state.json" -o state.json || echo '[]' > state.json
       - name: Collect stories
-        run: python3 wassup/build_news.py previous.json stories.json
+        run: python3 wassup/build_news.py previous.json state.json stories.json
       - name: Publish
         run: |
           test "$(python3 -c "import json;print(len(json.load(open('stories.json'))['stories'])>=100)")" = True
-          mkdir out && cp stories.json out/ && cd out
+          mkdir out && cp stories.json state.json out/ && cd out
           git init -q -b wassup-news && git config user.name "news helper" && git config user.email "news@users.noreply.github.com"
           git add . && git commit -qm "Latest stories"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" wassup-news
