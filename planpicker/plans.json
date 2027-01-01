@@ -1,0 +1,217 @@
+{
+  "checked": "2027-01-01",
+  "pickID": "visible",
+  "bigThree": "Big carriers for one line, with AutoPay and before taxes: T-Mobile $45, AT&T $50, Verizon $65.",
+  "plans": [
+    {
+      "id": "visible",
+      "name": "Visible",
+      "price": 25,
+      "networks": [
+        "verizon"
+      ],
+      "taxesIncluded": true,
+      "prepayMonths": 0,
+      "highSpeedGB": null,
+      "priority": false,
+      "hotspotGB": -1,
+      "hotspot": "Unlimited at 5 Mbps",
+      "data": "Unlimited. May slow when the network is busy.",
+      "video": "Up to 480p",
+      "hd": false,
+      "deal": {
+        "price": 19,
+        "months": 12,
+        "text": "New members: $19 a month for 1 year with code HOLIDAYHACK",
+        "code": "HOLIDAYHACK"
+      },
+      "yearly": 275,
+      "note": "One clear price with taxes included and no contract. Good for most people who want unlimited data.",
+      "url": "https://www.visible.com/plans"
+    },
+    {
+      "id": "us-mobile",
+      "name": "US Mobile Unlimited Starter",
+      "price": 25,
+      "networks": [
+        "verizon",
+        "tmobile",
+        "att"
+      ],
+      "taxesIncluded": true,
+      "prepayMonths": 0,
+      "highSpeedGB": 70,
+      "priority": false,
+      "hotspotGB": 20,
+      "hotspot": "20 GB on AT&T, 10 GB on Verizon or T-Mobile",
+      "data": "Unlimited on AT&T. 70 GB at high speed on Verizon or T-Mobile, then slow.",
+      "video": "Varies by network",
+      "hd": false,
+      "deal": null,
+      "yearly": 270,
+      "note": "You choose the network, and you can change it later without changing companies.",
+      "url": "https://www.usmobile.com/plans",
+      "onNetwork": {
+        "att": {
+          "highSpeedGB": null,
+          "hotspotGB": 20,
+          "hotspot": "20 GB",
+          "data": "Unlimited high-speed data. May slow when the network is busy."
+        },
+        "verizon": {
+          "highSpeedGB": 70,
+          "hotspotGB": 10,
+          "hotspot": "10 GB",
+          "data": "70 GB at high speed, then slow until next month."
+        },
+        "tmobile": {
+          "highSpeedGB": 70,
+          "hotspotGB": 10,
+          "hotspot": "10 GB",
+          "data": "70 GB at high speed, then slow until next month."
+        }
+      }
+    },
+    {
+      "id": "tello",
+      "name": "Tello Unlimited",
+      "price": 25,
+      "networks": [
+        "tmobile"
+      ],
+      "taxesIncluded": false,
+      "prepayMonths": 0,
+      "highSpeedGB": 50,
+      "priority": false,
+      "hotspotGB": 10,
+      "hotspot": "10 GB",
+      "data": "50 GB at high speed, then very slow until next month.",
+      "video": "Up to 480p",
+      "hd": false,
+      "deal": null,
+      "yearly": null,
+      "note": "Simple plan you can change any month. Includes calls to more than 60 countries.",
+      "url": "https://tello.com/buy/custom_plans"
+    },
+    {
+      "id": "mint",
+      "name": "Mint Mobile Unlimited",
+      "price": 30,
+      "networks": [
+        "tmobile"
+      ],
+      "taxesIncluded": false,
+      "prepayMonths": 12,
+      "highSpeedGB": null,
+      "priority": false,
+      "hotspotGB": 20,
+      "hotspot": "20 GB",
+      "data": "Unlimited. May slow after 50 GB when the network is busy.",
+      "video": "Up to 480p",
+      "hd": false,
+      "deal": {
+        "price": 15,
+        "months": 12,
+        "text": "New customers: $15 a month for the first 12 months, paid as $180 up front",
+        "code": null
+      },
+      "yearly": 360,
+      "note": "The lowest first-year price here, but you pay for 12 months at once.",
+      "url": "https://www.mintmobile.com/plans/"
+    },
+    {
+      "id": "visible-plus",
+      "name": "Visible+",
+      "price": 35,
+      "networks": [
+        "verizon"
+      ],
+      "taxesIncluded": true,
+      "prepayMonths": 0,
+      "highSpeedGB": null,
+      "priority": true,
+      "hotspotGB": -1,
+      "hotspot": "Unlimited at 10 Mbps",
+      "data": "Unlimited premium data that keeps its speed at busy times.",
+      "video": "Up to 1080p",
+      "hd": true,
+      "deal": {
+        "price": 29,
+        "months": 36,
+        "text": "New members: $29 a month for 3 years with code HOLIDAYHACK",
+        "code": "HOLIDAYHACK"
+      },
+      "yearly": 375,
+      "note": "Worth it if you need good speed at busy times, or HD video.",
+      "url": "https://www.visible.com/plans"
+    },
+    {
+      "id": "metro",
+      "name": "Metro by T-Mobile $40 Unlimited",
+      "price": 40,
+      "networks": [
+        "tmobile"
+      ],
+      "taxesIncluded": true,
+      "prepayMonths": 0,
+      "highSpeedGB": null,
+      "priority": false,
+      "hotspotGB": 0,
+      "hotspot": "Not included",
+      "data": "Unlimited. May slow after 35 GB when the network is busy.",
+      "video": "Not stated",
+      "hd": false,
+      "deal": null,
+      "yearly": null,
+      "note": "Sold online only. Metro has lower prices for some people who bring their own phone, so look at those too.",
+      "url": "https://www.metrobyt-mobile.com/cell-phone-plans"
+    },
+    {
+      "id": "visible-plus-pro",
+      "name": "Visible+ Pro",
+      "price": 45,
+      "networks": [
+        "verizon"
+      ],
+      "taxesIncluded": true,
+      "prepayMonths": 0,
+      "highSpeedGB": null,
+      "priority": true,
+      "hotspotGB": -1,
+      "hotspot": "Unlimited at 15 Mbps",
+      "data": "Unlimited premium data that keeps its speed at busy times.",
+      "video": "Up to 4K",
+      "hd": true,
+      "deal": {
+        "price": 39,
+        "months": 60,
+        "text": "New members: $39 a month for 5 years with code HOLIDAYHACK",
+        "code": "HOLIDAYHACK"
+      },
+      "yearly": 450,
+      "note": "The best video and the fastest hotspot here.",
+      "url": "https://www.visible.com/plans"
+    },
+    {
+      "id": "google-fi",
+      "name": "Google Fi Unlimited Standard",
+      "price": 50,
+      "networks": [
+        "tmobile"
+      ],
+      "taxesIncluded": false,
+      "prepayMonths": 0,
+      "highSpeedGB": 50,
+      "priority": false,
+      "hotspotGB": 25,
+      "hotspot": "25 GB",
+      "data": "50 GB at high speed, then slow until next month.",
+      "video": "Up to 480p",
+      "hd": false,
+      "deal": null,
+      "yearly": null,
+      "note": "Two lines cost $40 each. Google Fi also has a $35 plan without hotspot.",
+      "url": "https://fi.google.com/about/plans"
+    }
+  ]
+}
